@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head>
-<script src="js/android-downloads.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Prelims 2027 | MistakeLab · V52.0</title>
+<script src="js/android-downloads.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Prelims 2027 | MistakeLab · V53.0</title>
 
 
 
@@ -13,115 +13,119 @@
 
 
 
-<meta name="mistakelab-build" content="52.0-daily-execution"><meta name="theme-color" content="#f9f5ee">
-<script id="ml341-bootstrap" src="js/00-theme-bootstrap.js?v=52.0"></script>
-<link rel="stylesheet" href="css/base.css?v=52.0">
+<meta name="mistakelab-build" content="53.0-mobile"><meta name="theme-color" content="#ffffff">
+<script id="ml341-bootstrap" src="js/00-theme-bootstrap.js?v=53.0"></script>
+<link rel="stylesheet" href="css/base.css?v=53.0">
 
 
 
 
 
 
-<link rel="stylesheet" href="css/ui-and-landing.css?v=52.0">
+<link rel="stylesheet" href="css/ui-and-landing.css?v=53.0">
 
 
-<link rel="stylesheet" href="css/analytics.css?v=52.0">
+<link rel="stylesheet" href="css/analytics.css?v=53.0">
 
 
 
-<link rel="stylesheet" href="css/editorial.css?v=52.0">
+<link rel="stylesheet" href="css/editorial.css?v=53.0">
 
-<link rel="stylesheet" href="css/spaced-revision.css?v=52.0">
-<link rel="stylesheet" href="css/execution.css?v=52.0">
-<link rel="stylesheet" href="css/custom-topics.css?v=52.0">
-<link rel="stylesheet" href="css/daily-planner.css?v=52.0">
-<link rel="stylesheet" href="css/study-tools.css?v=52.0">
-<link rel="stylesheet" href="css/daily-hours.css?v=52.0">
-<link rel="stylesheet" href="css/backlog-tracker.css?v=52.0">
-<link rel="stylesheet" href="css/workspace-navigation.css?v=52.0">
-<link rel="stylesheet" href="css/quick-confidence.css?v=52.0">
-<link rel="stylesheet" href="css/dashboard-execution.css?v=52.0">
-<link rel="stylesheet" href="css/preparation-tools.css?v=52.0">
-<link rel="stylesheet" href="css/text-quiz.css?v=52.0">
-<link rel="stylesheet" href="css/android-mobile.css?v=52.1">
+<link rel="stylesheet" href="css/spaced-revision.css?v=53.0">
+<link rel="stylesheet" href="css/execution.css?v=53.0">
+<link rel="stylesheet" href="css/custom-topics.css?v=53.0">
+<link rel="stylesheet" href="css/daily-planner.css?v=53.0">
+<link rel="stylesheet" href="css/study-tools.css?v=53.0">
+<link rel="stylesheet" href="css/daily-hours.css?v=53.0">
+<link rel="stylesheet" href="css/backlog-tracker.css?v=53.0">
+<link rel="stylesheet" href="css/workspace-navigation.css?v=53.0">
+<link rel="stylesheet" href="css/quick-confidence.css?v=53.0">
+<link rel="stylesheet" href="css/dashboard-execution.css?v=53.0">
+<link rel="stylesheet" href="css/preparation-tools.css?v=53.0">
+<link rel="stylesheet" href="css/text-quiz.css?v=53.0">
+<link rel="stylesheet" href="css/android-mobile.css?v=53.0">
 </head><body>
-<script id="ml341-body-theme" src="js/01-apply-theme.js?v=52.0"></script><header><img class="ml34-header-art" src="assets/newspaper-reader.webp" alt="" aria-hidden="true"><h1>Prelims workspace</h1><span class="ml341-build">V52.0 · Scanned PDF Review</span><div>YOUR PERSONAL EXAM INTELLIGENCE WORKSPACE</div><button id="theme" class="alt" onclick="toggleTheme()">Theme</button></header><main><nav id="nav"></nav><section id="dashboard"></section><section id="mocks" class="hide"><div class="panel"><h2>Record a mock test</h2><form id="mockForm"><div class="fields"><label>Test name<input name="name" required placeholder="Saarthi FLT 01"></label><label>Date<input name="date" type="date" required></label><label>Paper<select name="paper"><option>GS I</option><option>CSAT</option></select></label><label>Total questions<input name="total" type="number" min="1" value="100" required></label><label>Correct<input name="correct" type="number" min="0" required></label><label>Wrong<input name="wrong" type="number" min="0" required></label><label>Marks per correct<input name="marks" type="number" min="0.01" step="any" value="2" required></label><label>Marks deducted per wrong answer<input name="penalty" type="number" min="0" step="0.01" value="0.66" required></label><label>Time taken (minutes)<input name="minutes" type="number" min="0"></label></div><label>Analysis / lessons<textarea name="notes"></textarea></label><button>Save mock</button></form></div><div class="panel"><h2>Mock history</h2><div id="mockList" class="scroll"></div></div></section><section id="mistakes" class="hide"><div class="panel"><h2>Add a mistake</h2><form id="mistakeForm"><div class="fields"><label>Mock test<select name="mock" id="mockSelect"></select></label><label>Subject<select name="subject" id="subjects"></select></label><label>Topic<input name="topic" required></label><label>Question number<input name="question"></label><label>Mistake type<select name="type"><option>Knowledge gap</option><option>Conceptual confusion</option><option>Forgot fact</option><option>Misread question</option><option>Wrong elimination</option><option>Blind guessing</option><option>Overthinking</option><option>Time management</option><option>Unattempted but known</option><option>Lucky correct</option></select></label><label>Confidence<select name="confidence"><option>Low</option><option>Medium</option><option>High</option></select></label><label>Date<input name="date" type="date" required></label></div><label>Question / active recall prompt<textarea name="prompt" required></textarea></label><label>My answer and why I got it wrong<textarea name="why"></textarea></label><label>Correct answer / concept<textarea name="answer" required></textarea></label><label>Source / prevention rule<input name="rule"></label><button>Save mistake</button></form></div><div class="panel"><h2>Mistake book</h2><div class="fields"><label>Search<input id="search" placeholder="Topic, question, subject…" oninput="render()"></label><label>Filter subject<select id="filter" onchange="render()"></select></label></div><div id="mistakeList"></div></div></section><section id="revision" class="hide"><div class="panel"><h2>Revision queue</h2><p class="muted">D1, D3, D5, D7, D15, D30; thereafter every 30 days. Reveal the answer only after attempting recall.</p><div id="queue"></div></div></section><section id="files" class="hide"><div class="panel"><h2>Upload your mistake books and mock analysis</h2><p>Store PDFs, Word documents, spreadsheets and images locally. Uploading archives the original file; it does not automatically extract questions or scores.</p><div class="fields"><label>Choose files<input id="uploads" type="file" multiple></label><label>Category<select id="fileCat"><option>Mistake book</option><option>Mock test analysis</option><option>Question paper</option><option>Answer key</option></select></label><label>Link to mock<select id="fileMock"></select></label></div><button onclick="upload()">Save files</button><p id="fileMsg" role="status"></p><div id="fileList"></div></div><div class="panel"><h2>Backup and transfer</h2><p>Export all structured records and original attachments. Importing a backup replaces the current data.</p><div class="actions"><button onclick="backup()">Export full backup</button><button class="alt" onclick="document.getElementById('restore').click()">Import backup</button><input id="restore" type="file" accept=".json" hidden style="display:none" onchange="restoreBackup(this)"></div></div></section><div id="examAnchor"></div></main><footer class="ml33-app-footer"><div class="ml33-credit"><div><span class="ml33-eyebrow">A LITTLE BETTER EVERY DAY</span><p>Made by <strong>ADARSH TRIPATHI</strong> with love <span aria-label="love">♡</span></p><small>Local-first · Optional private cloud sync · Keep regular backups</small></div></div></footer>
-<script src="js/02-app-core.js?v=52.0"></script>
+<script id="ml341-body-theme" src="js/01-apply-theme.js?v=53.0"></script><header><img class="ml34-header-art" src="assets/newspaper-reader.webp" alt="" aria-hidden="true"><h1>Prelims workspace</h1><span class="ml341-build">V53.0 · Mobile</span><div>YOUR PERSONAL EXAM INTELLIGENCE WORKSPACE</div><button id="theme" class="alt" onclick="toggleTheme()">Theme</button></header><main><nav id="nav"></nav><section id="dashboard"></section><section id="mocks" class="hide"><div class="panel"><h2>Record a mock test</h2><form id="mockForm"><div class="fields"><label>Test name<input name="name" required placeholder="Saarthi FLT 01"></label><label>Date<input name="date" type="date" required></label><label>Paper<select name="paper"><option>GS I</option><option>CSAT</option></select></label><label>Total questions<input name="total" type="number" min="1" value="100" required></label><label>Correct<input name="correct" type="number" min="0" required></label><label>Wrong<input name="wrong" type="number" min="0" required></label><label>Marks per correct<input name="marks" type="number" min="0.01" step="any" value="2" required></label><label>Marks deducted per wrong answer<input name="penalty" type="number" min="0" step="0.01" value="0.66" required></label><label>Time taken (minutes)<input name="minutes" type="number" min="0"></label></div><label>Analysis / lessons<textarea name="notes"></textarea></label><button>Save mock</button></form></div><div class="panel"><h2>Mock history</h2><div id="mockList" class="scroll"></div></div></section><section id="mistakes" class="hide"><div class="panel"><h2>Add a mistake</h2><form id="mistakeForm"><div class="fields"><label>Mock test<select name="mock" id="mockSelect"></select></label><label>Subject<select name="subject" id="subjects"></select></label><label>Topic<input name="topic" required></label><label>Question number<input name="question"></label><label>Mistake type<select name="type"><option>Knowledge gap</option><option>Conceptual confusion</option><option>Forgot fact</option><option>Misread question</option><option>Wrong elimination</option><option>Blind guessing</option><option>Overthinking</option><option>Time management</option><option>Unattempted but known</option><option>Lucky correct</option></select></label><label>Confidence<select name="confidence"><option>Low</option><option>Medium</option><option>High</option></select></label><label>Date<input name="date" type="date" required></label></div><label>Question / active recall prompt<textarea name="prompt" required></textarea></label><label>My answer and why I got it wrong<textarea name="why"></textarea></label><label>Correct answer / concept<textarea name="answer" required></textarea></label><label>Source / prevention rule<input name="rule"></label><button>Save mistake</button></form></div><div class="panel"><h2>Mistake book</h2><div class="fields"><label>Search<input id="search" placeholder="Topic, question, subject…" oninput="render()"></label><label>Filter subject<select id="filter" onchange="render()"></select></label></div><div id="mistakeList"></div></div></section><section id="revision" class="hide"><div class="panel"><h2>Revision queue</h2><p class="muted">D1, D3, D5, D7, D15, D30; thereafter every 30 days. Reveal the answer only after attempting recall.</p><div id="queue"></div></div></section><section id="files" class="hide"><div class="panel"><h2>Upload your mistake books and mock analysis</h2><p>Store PDFs, Word documents, spreadsheets and images locally. Uploading archives the original file; it does not automatically extract questions or scores.</p><div class="fields"><label>Choose files<input id="uploads" type="file" multiple></label><label>Category<select id="fileCat"><option>Mistake book</option><option>Mock test analysis</option><option>Question paper</option><option>Answer key</option></select></label><label>Link to mock<select id="fileMock"></select></label></div><button onclick="upload()">Save files</button><p id="fileMsg" role="status"></p><div id="fileList"></div></div><div class="panel"><h2>Backup and transfer</h2><p>Export all structured records and original attachments. Importing a backup replaces the current data.</p><div class="actions"><button onclick="backup()">Export full backup</button><button class="alt" onclick="document.getElementById('restore').click()">Import backup</button><input id="restore" type="file" accept=".json" hidden style="display:none" onchange="restoreBackup(this)"></div></div></section><div id="examAnchor"></div></main><footer class="ml33-app-footer"><div class="ml33-credit"><div><span class="ml33-eyebrow">A LITTLE BETTER EVERY DAY</span><p>Made by <strong>ADARSH TRIPATHI</strong> with love <span aria-label="love">♡</span></p><small>Local-first · Optional private cloud sync · Keep regular backups</small></div></div></footer>
+<script src="js/02-app-core.js?v=53.0"></script>
 <section id="exam" class="hide"></section><section id="smart" class="hide"></section><section id="insights" class="hide"></section>
-<script src="js/03-exam-and-reports.js?v=52.0"></script>
+<script src="js/03-exam-and-reports.js?v=53.0"></script>
 
-<script src="js/04-performance-analytics.js?v=52.0"></script>
+<script src="js/04-performance-analytics.js?v=53.0"></script>
 
-<script src="js/05-sidebar-icons.js?v=52.0"></script>
+<script src="js/05-sidebar-icons.js?v=53.0"></script>
 
-<script src="js/06-study-and-mistakes.js?v=52.0"></script>
+<script src="js/06-study-and-mistakes.js?v=53.0"></script>
 
 
 
-<script src="js/07-smart-practice.js?v=52.0"></script>
+<script src="js/07-smart-practice.js?v=53.0"></script>
 
 
 <div id="cloudGate" aria-label="MistakeLab welcome and sign in">
 <div id="ml33Landing" class="ml33-public">
- <div class="ml33-top"><a href="#" class="ml33-brand" aria-label="MistakeLab home"><img src="assets/mistake-mark.webp" alt=""><span>MistakeLab<span class="ml33-dot">.</span></span></a><span class="ml341-build">V52.0 · Scanned PDF Review</span><div class="ml33-toplinks"><button type="button" class="ml33-link" data-ml33-scroll="ml33How">How it works</button><button type="button" class="ml33-link" data-ml33-login>Log in</button><button type="button" class="ml33-cta" data-ml33-login>Get started <span aria-hidden="true">↗</span></button></div></div>
- <div class="ml33-hero"><div class="ml33-hero-copy"><span class="ml33-eyebrow">UPSC PRELIMS 2027 · YOUR STUDY WORKSPACE</span><h1>Make mistakes.<br>Make <em>progress.</em></h1><p>Every wrong answer is a chance to learn. Attempt mocks, understand your mistakes and build a better Prelims strategy — one question at a time.</p><div class="ml33-hero-actions"><button type="button" class="ml33-cta" data-ml33-login>Open my workspace <span aria-hidden="true">→</span></button><button type="button" class="ml33-outline" data-ml33-scroll="ml33How">Explore the tools</button></div><small>Private workspace · Cloud sync or local mode</small></div><figure class="ml33-motion"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/footer-detail.webp"><img src="assets/illustrated-students.gif" alt="Animated hand-drawn vignettes of people learning, reading and exploring" width="800" height="600"></picture><figcaption>Learning is a process, not a straight line.</figcaption></figure></div>
- <section class="ml33-how" id="ml33How"><span class="ml33-eyebrow">THE METHOD</span><h2>Attempt. Reflect. Repeat.</h2><div class="ml33-feature-grid"><article><span class="ml33-number">01 /</span><h3>Attempt with intent.</h3><p>Organise daily, weekly and full-length tests by subject. Practise with timers and a four-round strategy.</p></article><article><span class="ml33-number">02 /</span><h3>Find the patterns.</h3><p>Track repeated mistakes, negative marks, topic performance and SWOT analysis.</p></article><article><span class="ml33-number">03 /</span><h3>Revise what matters.</h3><p>Use Smart Practice, a revision queue, bookmarks and syllabus coverage to focus your study.</p></article></div></section>
- <div class="ml33-public-foot"><img src="assets/newspaper-reader.webp" alt="Illustration of a newspaper reader at a table"><div><img src="assets/newspaper-reader.webp" alt="Original handwritten Mistake logo" style="width:70px;height:auto;display:block;margin-bottom:8px"><span class="ml33-eyebrow">BUILT FOR THE JOURNEY</span><h2>Small steps. Real progress.</h2><p>Made by <strong>ADARSH TRIPATHI</strong> with love ♡</p><button type="button" class="ml33-outline" data-ml33-login>Start studying →</button></div></div>
+ <div class="m-brand"><img src="assets/mistake-mark.webp" alt="">MistakeLab</div>
+ <div class="m-cover"><img src="assets/study.svg" alt="An open book and a green pencil"></div>
+ <div class="m-intro"><small>UPSC PRELIMS 2027</small><h1>Make mistakes.<br>Make progress.</h1>
+ <p>Take a test, spot what went wrong and plan your next revision.</p>
+ <button class="m-enter" data-ml33-login>Get started <span>→</span></button>
+ <button class="m-guest" id="m-local">Continue on this device</button></div>
 </div>
 <div id="ml33LoginView" class="ml33-public ml33-login-view" hidden>
- <div class="ml33-top"><button type="button" class="ml33-brand ml33-link" id="ml33Back"><img src="assets/mistake-mark.webp" alt=""><span>MistakeLab<span class="ml33-dot">.</span></span></button><span class="ml341-build">V52.0 · Scanned PDF Review</span><button type="button" class="ml33-link" id="ml33BackLink">← Back to home</button></div>
- <div class="ml33-login-layout"><img class="ml33-people" src="assets/students-left.webp" alt="Hand-drawn students carrying books and backpacks"><div class="panel ml33-login-card"><span class="ml33-eyebrow">PRIVATE WORKSPACE</span><h2>Welcome back.</h2><p class="muted">Analyse mistakes. Fix concepts. Learn better.</p><label>Email address<input id="cloudEmail" type="email" autocomplete="email" placeholder="you@example.com"></label><label>Password<input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Enter your password"></label><div class="ml33-password-row"><label><input type="checkbox" id="ml33ShowPassword"> Show password</label></div><div class="ml33-auth-actions"><button id="cloudIn" type="button">Sign in</button><span>New to MistakeLab?</span><button id="cloudUp" class="alt" type="button">Create account</button></div><p id="cloudMessage" role="status" aria-live="polite"></p><button class="alt" id="cloudGuest" type="button">Continue locally</button><small>Your local data stays on this device.</small><button class="alt" id="cloudExit" hidden type="button">Sign out and retry</button></div><img class="ml33-people" src="assets/students-right.webp" alt="Hand-drawn students walking with study materials"></div>
+ <div class="ml33-top"><button type="button" class="ml33-brand ml33-link" id="ml33Back"><img src="assets/mistake-mark.webp" alt=""><span>MistakeLab<span class="ml33-dot">.</span></span></button><span class="ml341-build">V53.0 · Mobile</span><button type="button" class="ml33-link" id="ml33BackLink">← Back</button></div>
+ <div class="ml33-login-layout"><img class="ml33-people" src="assets/students-left.webp" alt="Hand-drawn students carrying books and backpacks"><div class="panel ml33-login-card"><span class="ml33-eyebrow">YOUR WORKSPACE</span><h2>Sign in</h2><p class="muted">Sync your tests, mistakes and study plan.</p><label>Email address<input id="cloudEmail" type="email" autocomplete="email" placeholder="you@example.com"></label><label>Password<input id="cloudPassword" type="password" autocomplete="current-password" placeholder="Enter your password"></label><div class="ml33-password-row"><label><input type="checkbox" id="ml33ShowPassword"> Show password</label></div><div class="ml33-auth-actions"><button id="cloudIn" type="button">Sign in</button><span>New to MistakeLab?</span><button id="cloudUp" class="alt" type="button">Create account</button></div><p id="cloudMessage" role="status" aria-live="polite"></p><button class="alt" id="cloudGuest" type="button">Continue locally</button><small>Your local data stays on this device.</small><button class="alt" id="cloudExit" hidden type="button">Sign out and retry</button></div><img class="ml33-people" src="assets/students-right.webp" alt="Hand-drawn students walking with study materials"></div>
  <div class="ml33-login-credit">Made by <strong>ADARSH TRIPATHI</strong> with love ♡</div>
 </div></div>
 <div id="cloudBar"><span id="cloudAccount">Guest workspace</span><button id="cloudLogin" class="alt">Sign in</button><button id="cloudSync" class="alt">Sync now</button><button id="cloudReload" class="alt">Reload cloud copy</button><button id="cloudSignout" class="alt" hidden>Sign out</button><span id="cloudStatus" role="status" aria-live="polite">Local mode</span></div>
-<script src="js/08-cloud-bar.js?v=52.0"></script>
-<script id="ml33-public-controller" src="js/09-landing-and-login.js?v=52.0"></script>
+<script src="js/08-cloud-bar.js?v=53.0"></script>
+<script id="ml33-public-controller" src="js/09-landing-and-login.js?v=53.0"></script>
 
-<script src="js/10-supabase-public-config.js?v=52.0"></script>
+<script src="js/10-supabase-public-config.js?v=53.0"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="vendor/supabase.js"></script>
 
-<script src="js/11-supabase-data-sync.js?v=52.0"></script>
+<script src="js/11-supabase-data-sync.js?v=53.0"></script>
 
-<script src="js/12-scanned-pdf-support.js?v=52.0"></script>
+<script src="js/12-scanned-pdf-support.js?v=53.0"></script>
 
-<script src="js/13-pdf-extraction-parsers.js?v=52.0"></script>
+<script src="js/13-pdf-extraction-parsers.js?v=53.0"></script>
 
-<script src="js/14-source-document-viewer.js?v=52.0"></script>
+<script src="js/14-source-document-viewer.js?v=53.0"></script>
 
-<script src="js/15-large-test-workflow.js?v=52.0"></script>
+<script src="js/15-large-test-workflow.js?v=53.0"></script>
 
-<script src="js/37-subject-trends.js?v=52.0"></script>
-<script src="js/16-countdown-and-charts.js?v=52.0"></script>
+<script src="js/37-subject-trends.js?v=53.0"></script>
+<script src="js/16-countdown-and-charts.js?v=53.0"></script>
 
-<script id="ml28-daily-quote" src="js/17-daily-quote-rotation.js?v=52.0"></script>
+<script id="ml28-daily-quote" src="js/17-daily-quote-rotation.js?v=53.0"></script>
 
-<script src="js/18-strategy-lab.js?v=52.0"></script>
-
-
-<script src="js/19-data-management.js?v=52.0"></script>
+<script src="js/18-strategy-lab.js?v=53.0"></script>
 
 
-<script src="js/20-pnp-calendar.js?v=52.0"></script>
-<script src="js/21-revision-engine.js?v=52.0"></script>
-<script src="js/22-upsc-prompts.js?v=52.0"></script>
-<script src="js/23-spaced-revision.js?v=52.0"></script>
-<script src="js/24-master-schedule.js?v=52.0"></script>
-<script src="js/25-execution-dashboard.js?v=52.0"></script>
-<script src="js/26-custom-topics.js?v=52.0"></script>
-<script src="js/27-daily-planner.js?v=52.0"></script>
-<script src="js/28-study-tools.js?v=52.0"></script>
-<script src="js/29-daily-hours.js?v=52.0"></script>
-<script src="js/30-backlog-tracker.js?v=52.0"></script>
-<script src="js/31-workspace-navigation.js?v=52.0"></script>
-<script src="js/32-quick-confidence.js?v=52.0"></script>
-<script src="js/33-dashboard-model.js?v=52.0"></script>
-<script src="js/34-dashboard-execution.js?v=52.0"></script>
-<script src="js/35-preparation-model.js?v=52.0"></script>
-<script src="js/36-preparation-tools.js?v=52.0"></script>
-<script src="js/38-text-quiz-parser.js?v=52.0"></script>
-<script src="js/39-text-quiz-ui.js?v=52.0"></script>
-<script src="js/40-question-count.js?v=52.0"></script>
-<script src="js/41-first-question-recovery.js?v=52.0"></script>
+<script src="js/19-data-management.js?v=53.0"></script>
+
+
+<script src="js/20-pnp-calendar.js?v=53.0"></script>
+<script src="js/21-revision-engine.js?v=53.0"></script>
+<script src="js/22-upsc-prompts.js?v=53.0"></script>
+<script src="js/23-spaced-revision.js?v=53.0"></script>
+<script src="js/24-master-schedule.js?v=53.0"></script>
+<script src="js/25-execution-dashboard.js?v=53.0"></script>
+<script src="js/26-custom-topics.js?v=53.0"></script>
+<script src="js/27-daily-planner.js?v=53.0"></script>
+<script src="js/28-study-tools.js?v=53.0"></script>
+<script src="js/29-daily-hours.js?v=53.0"></script>
+<script src="js/30-backlog-tracker.js?v=53.0"></script>
+<script src="js/31-workspace-navigation.js?v=53.0"></script>
+<script src="js/32-quick-confidence.js?v=53.0"></script>
+<script src="js/33-dashboard-model.js?v=53.0"></script>
+<script src="js/34-dashboard-execution.js?v=53.0"></script>
+<script src="js/35-preparation-model.js?v=53.0"></script>
+<script src="js/36-preparation-tools.js?v=53.0"></script>
+<script src="js/38-text-quiz-parser.js?v=53.0"></script>
+<script src="js/39-text-quiz-ui.js?v=53.0"></script>
+<script src="js/40-question-count.js?v=53.0"></script>
+<script src="js/41-first-question-recovery.js?v=53.0"></script>
+<script src="js/42-mobile.js"></script>
+<script src="js/43-native-workspace.js"></script>
 </body>
 </html>

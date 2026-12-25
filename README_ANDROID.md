@@ -1,32 +1,50 @@
-# MistakeLab for Android
+# MistakeLab 53 for Android
 
-This is an Android Studio / Gradle project containing MistakeLab V52. It wraps the existing HTML, CSS and JavaScript in an Android WebView and keeps the existing Supabase public configuration. It includes a system file picker and a Save dialog for files made by the app. Android 7.0 or newer is required.
+Install MistakeLab-53.apk on an Android 7 or newer phone with an up-to-date Android System WebView. If the system WebView is outdated, modern JavaScript features may be unavailable. This is an independently signed app. Its package is com.mistakelab.upsc.mobile. Your earlier app has its own storage and stays installed.
 
-This source project was prepared without an Android SDK and its APK has not been built or tested on a phone yet. GitHub Actions can build a debug APK for personal testing; this is not a signed production release.
+## Bring over your work
 
-## Build the APK with GitHub Actions
+1. Keep the previous app installed. For local data, go to Uploads & backup in that app, choose Export full backup and save the JSON privately.
+2. Open MistakeLab 53 and choose Continue on this device. In More → Uploads & backup choose Import backup and select that file. Importing replaces records in the selected workspace. Check your test count, topics, and study hours before removing an older installation.
+3. If you already use cloud sync, sign in to the same account and check the records before importing anything. The app inherits the existing Supabase project URL and public browser key. Keep service keys out of the client. Review database and storage access policies before public distribution.
 
-1. Extract this ZIP on your computer.
-2. Create a **new, private** GitHub repository for the Android project, so your existing website stays separate.
-3. Upload the **contents** of the extracted `MistakeLab-Android` folder to the repository root. Include the `.github` folder: on macOS Finder, press Command + Shift + . to show hidden files. At the repository root you should see `settings.gradle`, `build.gradle`, `app`, and `.github`.
-4. Open the repository's **Actions** tab. If prompted, enable Actions.
-5. Select **Build Android APK** on the left, then **Run workflow** and **Run workflow** again.
-6. Open the completed run. At the bottom under **Artifacts**, download **MistakeLab-Android-APK**. Extract it to get `app-debug.apk`.
-7. Transfer the APK to your Android phone, open it in Files and install it. Android may ask you to allow installation from the app you used to open the file. Open MistakeLab after installation.
+## Using the mobile layout
 
-You must be signed in to GitHub to download the artifact. If the workflow fails, open the failed step's log and share it for diagnosis.
+- Home shows your countdown, daily study goal, weekly progress and planner. Tap Log time for a manual session. Tap the target to change your goal.
+- Open Plan to see scheduled work. Add topic creates spaced reviews. Home → Show full dashboard opens the detailed reports.
+- Tests offers My tests, Import PDF and Paste text. Check extracted questions and answers before saving. You can rate confidence with a single tap.
+- Stats opens performance analysis. More opens a searchable list including backlog, subject trends, preparation tools and backups. The account icon opens sync and theme controls.
+- Core scripts, PDF.js and the Supabase client are bundled. Cloud features and scanned-page OCR need an internet connection. Android exports have a 15 MB per-file limit. Large scans can exceed phone memory.
 
-## Sync and data
+## Source and builds
 
-- Sign in with the same Supabase account you use on the website. Follow the existing sync status and verify that records appear before relying on them.
-- The Android app has separate local storage from your phone or laptop browser. Existing guest-only data does not automatically appear. Keep a backup on the original device before changing anything; use the website's existing sync or backup features to transfer data.
-- Supabase authentication and sync need internet. PDF/OCR dependencies and some other libraries use CDNs, so PDF import may also need internet. The local interface is bundled, but offline behavior has not been fully verified.
-- For new accounts, the confirmation email uses the Supabase project's configured Site URL. Confirm the email and then return to the Android app to sign in.
-- Uninstalling the app removes its local data. Do not uninstall it until your data is synced and/or backed up.
-- Android's Save dialog handles supported generated files up to 15 MB. PDFs opened from the source viewer are saved so they can be opened in a PDF app. Larger files should be exported using the browser version.
+The Android project uses JDK 17, Android SDK 35, Gradle 8.9 and Android Gradle Plugin 8.7.3. The app is a local HTML, CSS and JavaScript workspace inside Android WebView. Start in app/src/main/assets/index.html. Mobile styles live in css/android-mobile.css and navigation in js/42-mobile.js. Native code handles insets, Android Back, open and save dialogs.
 
-## Android Studio
+Run from the project root with Gradle installed.
 
-Open the extracted project folder in Android Studio, allow Gradle to sync and install requested SDK packages, then choose **Build > Build APK(s)**. The generated debug APK is in `app/build/outputs/apk/debug/`.
+```sh
+gradle --no-daemon assembleDebug
+```
 
-The Android wrapper and cloud sync require real-device verification. The debug APK is intended for personal testing, not Play Store distribution.
+Debug builds use com.mistakelab.upsc.mobile.dev and their own signing key. The included GitHub Actions workflow creates a debug artifact. The delivered installation APK was compiled directly with the Android SDK platform 35, AAPT2, Java, D8, zipalign and apksigner. It passed signature and alignment verification. The debug workflow was not run here.
+
+## Future updates
+
+Save the private signing backup separately from this repository. To install an update over this APK, keep the release application ID, increment versionCode, and use the same signing key. Build with `gradle assembleRelease` and sign the unsigned release APK with the Android SDK apksigner command. Enter the password at the prompt. Keep the keystore, signing backup and password out of version control.
+
+```sh
+apksigner sign --ks /private/path/mobile.p12 --ks-key-alias mistakelab --out MistakeLab-update.apk app/build/outputs/apk/release/app-release-unsigned.apk
+apksigner verify --verbose MistakeLab-update.apk
+```
+
+## Checks
+
+```sh
+cd app/src/main/assets
+python3 verify.py
+node --test tests/*.test.cjs
+```
+
+The manifest matches this delivery. Refresh its checksums after intended code changes. The legacy web documentation in this directory describes earlier builds. Use this file for Android.
+
+Browser layout checks covered all fifteen sections at 320, 360, 390, 430 and 760 CSS pixels wide. Other browser checks covered topic creation, study log persistence, PDF text reading, text quiz import, answer confidence, submission and reload. Live account sync, OCR downloads, the device file picker, and installation on a physical phone remain untested.

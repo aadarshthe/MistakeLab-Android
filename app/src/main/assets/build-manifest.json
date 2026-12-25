@@ -1,7 +1,6 @@
 {
-  "source": "/mnt/data/upsc_mistake_lab_v34_1_refresh_fixed.html",
-  "source_size": 2416312,
-  "index_size": 14094,
+  "version": "53.0-mobile",
+  "index_size": 11783,
   "styles": [
     {
       "name": "analytics.css",
@@ -10,8 +9,8 @@
     },
     {
       "name": "android-mobile.css",
-      "bytes": 4891,
-      "sha256": "3c1af384e6c4ead0a7dcdcd6d5adeefb7d6c39e60b3ce0e330ae0ef9d2a24655"
+      "bytes": 22192,
+      "sha256": "6d1fc1a511334ccc128c0790ada810b741f7d4d3051451c2800be2e354de41f7"
     },
     {
       "name": "backlog-tracker.css",
@@ -92,8 +91,8 @@
   "scripts": [
     {
       "name": "00-theme-bootstrap.js",
-      "bytes": 681,
-      "sha256": "6081da7de0ce5a6d711881673b7627eeb7e12ccb6fbbb3e6358258cfbaa0e1fc"
+      "bytes": 669,
+      "sha256": "84229e541d9af07bb82e870a76a203dc94adbea4a05d428f700b91c7b15f5051"
     },
     {
       "name": "01-apply-theme.js",
@@ -107,8 +106,8 @@
     },
     {
       "name": "03-exam-and-reports.js",
-      "bytes": 37267,
-      "sha256": "7592f9fa01ac22639e2281397673f2113b39212d144eee2f419f99393177578e"
+      "bytes": 37251,
+      "sha256": "3efe1567e62fd6b4e805d121f244f472e1fd407721de2c7c8e9c3c5f27fecb2f"
     },
     {
       "name": "04-performance-analytics.js",
@@ -137,8 +136,8 @@
     },
     {
       "name": "09-landing-and-login.js",
-      "bytes": 1291,
-      "sha256": "26330a56e11f7a1e42d9566ea7068341375a8f780635db5cdc40f9f41b333139"
+      "bytes": 1292,
+      "sha256": "35699ae64f50f4894e94cd2493668a4e80386b4e96e71cedc790cbc9f2e8a09c"
     },
     {
       "name": "10-supabase-public-config.js",
@@ -152,23 +151,23 @@
     },
     {
       "name": "12-scanned-pdf-support.js",
-      "bytes": 1710,
-      "sha256": "70fbbda99e1ac9da012c696595e4f4b465bfb8a9af37283b9568debfbbf11b3a"
+      "bytes": 1630,
+      "sha256": "c62e7332dd138adaacab5b5a347f72b9c898af74fcd69c569be2e90d1845e03c"
     },
     {
       "name": "13-pdf-extraction-parsers.js",
-      "bytes": 13169,
-      "sha256": "de555d2be696797382165bd6e8ebd3730282ec03ba5555b734f0742a66c99d69"
+      "bytes": 13089,
+      "sha256": "225c493e9af08819699b0a0f5331b15ee64850bb59641755fd04ca1ab1ff9350"
     },
     {
       "name": "14-source-document-viewer.js",
-      "bytes": 10580,
-      "sha256": "b0cf4e4138f1af3f06ea49d7e8ca85ea7d12aa9c7039b9f91e81337df7859359"
+      "bytes": 10500,
+      "sha256": "1081cbf5aa01e2f12112a93bcd8f6ee8316271c68e57a46ff1bc36fc6e58ea49"
     },
     {
       "name": "15-large-test-workflow.js",
-      "bytes": 9376,
-      "sha256": "d0509c5faeffbe39b8a606a6d1619d8cd2b2d9421d7ab0ee4848c30c49d32896"
+      "bytes": 9296,
+      "sha256": "7c29aa2825010b2df6fbf5a8f2b34e95e5a1212c470fb1836ee3c9f6beda7dd9"
     },
     {
       "name": "16-countdown-and-charts.js",
@@ -287,8 +286,8 @@
     },
     {
       "name": "39-text-quiz-ui.js",
-      "bytes": 3862,
-      "sha256": "9b2d79109aefb98915aaecc338bb5e92fcb5f0f3741fd8217e59558cf7752988"
+      "bytes": 3885,
+      "sha256": "4392af07d3fa1a21a579636db2d327bacb567216f49fc47229089c81189a4a12"
     },
     {
       "name": "40-question-count.js",
@@ -301,42 +300,71 @@
       "sha256": "b8bbe2e14dc6b617e52dad77192b633cd18db7b719d4c46305f8c9c0f116cfa9"
     },
     {
+      "name": "42-mobile.js",
+      "bytes": 12789,
+      "sha256": "4e6b17ac5cea37463bfe6669f82556086cca1d4e60d52543c12f5e564d2a357f"
+    },
+    {
+      "name": "43-native-workspace.js",
+      "bytes": 4372,
+      "sha256": "21f6632ac6088cfc804533c40638181412c17c89843b53fecad2a3ab97686c29"
+    },
+    {
       "name": "android-downloads.js",
       "bytes": 1272,
       "sha256": "a371e6b0f9150fa3f3e122d034b23a30f1b4738999895d56e541bd758cd932c1"
     }
   ],
   "assets": {
-    "mistake-mark.webp": {
-      "bytes": 17506,
-      "sha256": "cdb44c4a8efafd75455ed5013b6a4918e2adf804479acf13514b75f23c7f665f",
-      "mime": "image/webp"
-    },
-    "newspaper-reader.webp": {
-      "bytes": 91100,
-      "sha256": "4a58d91fe03c93800585630eefb218148b9dfa650e5c2cfd4ef11bb8a057d6bd",
-      "mime": "image/webp"
-    },
     "footer-detail.webp": {
       "bytes": 19586,
-      "sha256": "ae65dff3d58b30e341fd018c32fabbd7618f9627444fd9cb0109d0d2c6140e4d",
-      "mime": "image/webp"
+      "sha256": "ae65dff3d58b30e341fd018c32fabbd7618f9627444fd9cb0109d0d2c6140e4d"
     },
     "illustrated-students.gif": {
       "bytes": 932297,
-      "sha256": "eb8a9cd411a129c514ada2937af91a259ca7b5beb8221361874a9d888b292a30",
-      "mime": "image/gif"
+      "sha256": "eb8a9cd411a129c514ada2937af91a259ca7b5beb8221361874a9d888b292a30"
+    },
+    "mistake-mark.webp": {
+      "bytes": 71396,
+      "sha256": "c4a501a47eabe91d0078afcceb0735efe056b6fb3e231a58fa5ae4f677115610"
+    },
+    "newspaper-reader.webp": {
+      "bytes": 91100,
+      "sha256": "4a58d91fe03c93800585630eefb218148b9dfa650e5c2cfd4ef11bb8a057d6bd"
     },
     "students-left.webp": {
       "bytes": 20004,
-      "sha256": "e55689b26f2e2193dc343b89e1d1ddb3028447fb50391d9aa8a7fd5bad317654",
-      "mime": "image/webp"
+      "sha256": "e55689b26f2e2193dc343b89e1d1ddb3028447fb50391d9aa8a7fd5bad317654"
     },
     "students-right.webp": {
       "bytes": 21878,
-      "sha256": "d008bd6e50826e845471fdd5dcb626297d80c884ec22b830973a38f51e583886",
-      "mime": "image/webp"
+      "sha256": "d008bd6e50826e845471fdd5dcb626297d80c884ec22b830973a38f51e583886"
+    },
+    "study.svg": {
+      "bytes": 1711,
+      "sha256": "109526d633ce9ea4f212eab576bb0f767f1b6c37b130d81c896b06c0546d1058"
     }
   },
-  "build": "52.0-scanned-pdf-review"
+  "vendor": {
+    "PDF-LICENSE.txt": {
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    "SUPABASE-LICENSE.txt": {
+      "bytes": 1065,
+      "sha256": "334dd6820e2eaeab2064e7c59001b810566728a28a41a7c1dbf69bbee17d0936"
+    },
+    "pdf.min.js": {
+      "bytes": 352645,
+      "sha256": "27fc2a057a00f92a4334ad06e17dbd7259912954e9fb7f76400bcca5fd190a9c"
+    },
+    "pdf.worker.min.js": {
+      "bytes": 1375838,
+      "sha256": "1baa1844c89c80a5b2797c916e75ab29254be46d8e9cb53cb6364d7aad84be36"
+    },
+    "supabase.js": {
+      "bytes": 223499,
+      "sha256": "4ec3b7e87b1e41c3b11e62ff3a5a066bb8f35cc18a9f06ea97e03ed58952b782"
+    }
+  }
 }

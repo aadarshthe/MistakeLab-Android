@@ -34,7 +34,8 @@ drawExam=function(...args){
    const warning=result.conflicts.length?' Conflicting answers: '+result.conflicts.join(', ')+'.':'';
    $('importstatus').textContent=`Pasted text: ${result.questionCount}/${result.count} questions and ${result.answerCount}/${result.count} answers detected. ${missing} incomplete questions, ${missingAnswers} missing or conflicting answers.`+warning+' Questions primarily from '+result.questionSource+' text. Review content and answers before saving.';
    previewImport();
-   status.textContent='Draft ready below the PDF import section.';
+   status.textContent='Your draft is ready for review.';
+   globalThis.mlReviewDraft?.();
    $('preview').scrollIntoView({behavior:'smooth',block:'start'});
   }catch(err){status.textContent=err.message}
  });

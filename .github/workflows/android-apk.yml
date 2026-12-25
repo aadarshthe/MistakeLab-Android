@@ -1,28 +1,40 @@
+
 name: Build and test Android APK
+
 on:
   workflow_dispatch:
   push:
-    branches: [ main ]
+    branches: [main]
+
 permissions:
   contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
-      - uses: actions/setup-node@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
         with:
           node-version: '22'
+
       - name: Verify bundled workspace
         working-directory: app/src/main/assets
         run: |
           python3 verify.py
           node --test tests/*.test.cjs
+
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4
         with:
@@ -30,13 +42,43 @@ jobs:
 
       - name: Install required Android SDK packages
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
-      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Setup Gradle 8.9
+        uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - name: Test, lint and build
-        run: gradle --no-daemon :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
-      - uses: actions/upload-artifact@v4
+
+      - name: Run Android unit tests
+        run: gradle --no-daemon :app:testDebugUnitTest
+
+      - name: Run Android lint checks
+        run: gradle --no-daemon :app:lintDebug
+
+      - name: Build Android APK
+        run: gradle --no-daemon :app:assembleDebug
+
+      - name: Upload Android APK
+        uses: actions/upload-artifact@v4
         with:
           name: MistakeLab-57-Development-APK
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+
+      - name: Upload Android lint reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: MistakeLab-Lint-Report
+          path: |
+            app/build/reports/lint-results-debug.html
+            app/build/reports/lint-results-debug.xml
+            app/build/intermediates/lint_intermediate_text_report/debug/lintReportDebug/lint-results-debug.txt
+          if-no-files-found: warn
+
+      - name: Upload unit test reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: MistakeLab-Unit-Test-Report
+          path: app/build/reports/tests/testDebugUnitTest/
+          if-no-files-found: warn

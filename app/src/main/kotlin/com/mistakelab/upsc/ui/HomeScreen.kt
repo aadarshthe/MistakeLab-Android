@@ -1,6 +1,7 @@
 package com.mistakelab.upsc.ui
 
 import androidx.compose.foundation.Image
+import androidx.compose.material.icons.automirrored.outlined.ArrowForward
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -70,7 +71,7 @@ fun HomeScreen(state: WorkspaceSnapshot, onAction: (String,String) -> Unit) {
                             Icon(Icons.Outlined.Search,null,tint=c.primary)
                             Spacer(Modifier.width(10.dp))
                             Text("Search study tools",Modifier.weight(1f),style=MaterialTheme.typography.bodyLarge,color=c.onSurface)
-                            Icon(Icons.Outlined.ArrowForward,null,tint=c.onSurfaceVariant)
+                            Icon(Icons.AutoMirrored.Outlined.ArrowForward,null,tint=c.onSurfaceVariant)
                         }
                     }
                 }
@@ -83,7 +84,7 @@ fun HomeScreen(state: WorkspaceSnapshot, onAction: (String,String) -> Unit) {
                         Spacer(Modifier.height(14.dp))
                         Button(onClick={onAction("plan","")}) {
                             Text("Plan my day")
-                            Spacer(Modifier.width(8.dp)); Icon(Icons.Outlined.ArrowForward,null,Modifier.size(18.dp))
+                            Spacer(Modifier.width(8.dp)); Icon(Icons.AutoMirrored.Outlined.ArrowForward,null,Modifier.size(18.dp))
                         }
                     }
                 }

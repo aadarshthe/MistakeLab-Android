@@ -32,6 +32,7 @@ public class LegacyWorkspaceActivity extends androidx.activity.ComponentActivity
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
         web = new WebView(this);
+        registerBackNavigation();
         android.widget.FrameLayout root = new android.widget.FrameLayout(this);
         root.addView(web, new android.widget.FrameLayout.LayoutParams(-1, -1));
         mountWorkspace(root);
@@ -153,7 +154,22 @@ public class LegacyWorkspaceActivity extends androidx.activity.ComponentActivity
         }
     }
     @Override protected void onSaveInstanceState(Bundle state) { super.onSaveInstanceState(state); web.saveState(state); }
-    @Override public void onBackPressed() { web.evaluateJavascript("Boolean(window.mlBack && window.mlBack())", handled -> {
-            if (!"true".equals(handled)) moveTaskToBack(true);
-        }); }
+    private void registerBackNavigation() {
+    getOnBackPressedDispatcher().addCallback(
+        this,
+        new androidx.activity.OnBackPressedCallback(true) {
+            @Override
+            public void handleOnBackPressed() {
+                web.evaluateJavascript(
+                    "Boolean(window.mlBack && window.mlBack())",
+                    handled -> {
+                        if (!isDestroyed() && !"true".equals(handled)) {
+                            moveTaskToBack(true);
+                        }
+                    }
+                );
+            }
+        }
+    );
+    }
 }

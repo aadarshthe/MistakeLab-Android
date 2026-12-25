@@ -1,0 +1,332 @@
+{
+  "source": "/mnt/data/upsc_mistake_lab_v34_1_refresh_fixed.html",
+  "source_size": 2416312,
+  "index_size": 13985,
+  "styles": [
+    {
+      "name": "analytics.css",
+      "bytes": 7790,
+      "sha256": "891b1c724b8030981c39dc3b1a7419e672074fc92d378730563134c33cdd9c01"
+    },
+    {
+      "name": "backlog-tracker.css",
+      "bytes": 1055,
+      "sha256": "7a706ba9d6340b80e36b9d8d6f7d23200a59e87ad78dbf6bc68b0ba633b9fef7"
+    },
+    {
+      "name": "base.css",
+      "bytes": 21758,
+      "sha256": "8f57f2ad7840912785e7ca004588578de3d9df7e0018122b35717280c6877467"
+    },
+    {
+      "name": "custom-topics.css",
+      "bytes": 764,
+      "sha256": "dab5cab688aab6b8d5e012205c61e94393cc3e3ed43433c61560c953f2333f1f"
+    },
+    {
+      "name": "daily-hours.css",
+      "bytes": 1866,
+      "sha256": "35e9d9bc8f94cb668dab540614045a22812dcfc52ad611695953d6773a364177"
+    },
+    {
+      "name": "daily-planner.css",
+      "bytes": 2171,
+      "sha256": "23cd2e0d4480dee61e71db27ce363f95c7ecd42718eb718b7bdf3d75d4c87369"
+    },
+    {
+      "name": "dashboard-execution.css",
+      "bytes": 2641,
+      "sha256": "f23ab2e1f9e8736ddd9653fc767563a4fd96bfec51cee6404cd1b999b6e145b6"
+    },
+    {
+      "name": "editorial.css",
+      "bytes": 10969,
+      "sha256": "10e9c5fcd84b8202b979d9f1804cb4eb7fdb76e922ca40de6179368285734c8d"
+    },
+    {
+      "name": "execution.css",
+      "bytes": 1457,
+      "sha256": "3b108e8b3dffcb11a6d34b99aa23c8c6cc9bfb89bf9863c49a0300ec860973df"
+    },
+    {
+      "name": "preparation-tools.css",
+      "bytes": 2043,
+      "sha256": "e7d74a0cbcef4c3873f955b7b813608c330d76365a0b5776261b38e8c6e6f6d0"
+    },
+    {
+      "name": "quick-confidence.css",
+      "bytes": 1021,
+      "sha256": "f4e738248bb07002d4346fb3403a0e866eb91c720c88b4d5ed87e0f07a4daa30"
+    },
+    {
+      "name": "spaced-revision.css",
+      "bytes": 5874,
+      "sha256": "455cf7316207fce16b2c7e59c4b64601d2fc23b44e6cc589a068cbfc8e322f38"
+    },
+    {
+      "name": "study-tools.css",
+      "bytes": 1550,
+      "sha256": "dca8467379a8cac99e1006d0febf0ef28178240b3e43c29d290175e9312bda5c"
+    },
+    {
+      "name": "text-quiz.css",
+      "bytes": 393,
+      "sha256": "0dfed88bf1101ee11b26eafb917d7e97542863a2b440ca23e768573f820bf29c"
+    },
+    {
+      "name": "ui-and-landing.css",
+      "bytes": 11250,
+      "sha256": "00c7424c9e975bb1435f98b30e005e76e8e48643c87c3ad4bf73832a3d83ca38"
+    },
+    {
+      "name": "workspace-navigation.css",
+      "bytes": 5305,
+      "sha256": "4726de60047d616ea9ac0b35b2bf69d5144ee684c8cf84c84a07573701cd7b83"
+    }
+  ],
+  "scripts": [
+    {
+      "name": "00-theme-bootstrap.js",
+      "bytes": 681,
+      "sha256": "6081da7de0ce5a6d711881673b7627eeb7e12ccb6fbbb3e6358258cfbaa0e1fc"
+    },
+    {
+      "name": "01-apply-theme.js",
+      "bytes": 43,
+      "sha256": "d07c6d7952d0372969e9026f025d68e44746a7e5f151c8f83f6a7d4b66848d60"
+    },
+    {
+      "name": "02-app-core.js",
+      "bytes": 11013,
+      "sha256": "7d9aa166db294e3c4f14e75069fda2cdde7a531d8309b0b5fb205fdd8921ede9"
+    },
+    {
+      "name": "03-exam-and-reports.js",
+      "bytes": 37267,
+      "sha256": "7592f9fa01ac22639e2281397673f2113b39212d144eee2f419f99393177578e"
+    },
+    {
+      "name": "04-performance-analytics.js",
+      "bytes": 8200,
+      "sha256": "80f07c85391d85a23bde50531db75628223dea37a31ba41113c5d7ba5133c089"
+    },
+    {
+      "name": "05-sidebar-icons.js",
+      "bytes": 2586,
+      "sha256": "2be3a6db82f62fd0aab9741f25aff19bb025f0e22394b573828f8e079e0efcf0"
+    },
+    {
+      "name": "06-study-and-mistakes.js",
+      "bytes": 5363,
+      "sha256": "3e2604c650307d6919d3c566127bfa02a91f80225a7898c0d63d118d876de9ba"
+    },
+    {
+      "name": "07-smart-practice.js",
+      "bytes": 7350,
+      "sha256": "9d874a6d0190d6a1d9bb15ac47f4512f885798daf204a06005d09df192004602"
+    },
+    {
+      "name": "08-cloud-bar.js",
+      "bytes": 78,
+      "sha256": "e049746910afcd16132828ec46ede2ab5b11aacea01131138b9dbb869e72f651"
+    },
+    {
+      "name": "09-landing-and-login.js",
+      "bytes": 1291,
+      "sha256": "26330a56e11f7a1e42d9566ea7068341375a8f780635db5cdc40f9f41b333139"
+    },
+    {
+      "name": "10-supabase-public-config.js",
+      "bytes": 293,
+      "sha256": "c3904346ec4614c7757b5a8888a4d86eaaa1d0f147e23ab544a40be123ade5ce"
+    },
+    {
+      "name": "11-supabase-data-sync.js",
+      "bytes": 15547,
+      "sha256": "c709d7233f5fc513946c1aa3bc5a4f1bb200970d4ced779d1c52961cce15d72c"
+    },
+    {
+      "name": "12-scanned-pdf-support.js",
+      "bytes": 1710,
+      "sha256": "70fbbda99e1ac9da012c696595e4f4b465bfb8a9af37283b9568debfbbf11b3a"
+    },
+    {
+      "name": "13-pdf-extraction-parsers.js",
+      "bytes": 13169,
+      "sha256": "de555d2be696797382165bd6e8ebd3730282ec03ba5555b734f0742a66c99d69"
+    },
+    {
+      "name": "14-source-document-viewer.js",
+      "bytes": 10580,
+      "sha256": "b0cf4e4138f1af3f06ea49d7e8ca85ea7d12aa9c7039b9f91e81337df7859359"
+    },
+    {
+      "name": "15-large-test-workflow.js",
+      "bytes": 9376,
+      "sha256": "d0509c5faeffbe39b8a606a6d1619d8cd2b2d9421d7ab0ee4848c30c49d32896"
+    },
+    {
+      "name": "16-countdown-and-charts.js",
+      "bytes": 9575,
+      "sha256": "056cda60d8e2acd56740bd4de928ee1694479512101ea03173606c55d8b1b86b"
+    },
+    {
+      "name": "17-daily-quote-rotation.js",
+      "bytes": 16204,
+      "sha256": "3c0da50fedf000afacd597d369715703a49591fbf28f15e0bdbbb73a161841c3"
+    },
+    {
+      "name": "18-strategy-lab.js",
+      "bytes": 31481,
+      "sha256": "7750e0f6539c3121255644052c7f12ce013e2689588381bd6bc1bd8c605f4c31"
+    },
+    {
+      "name": "19-data-management.js",
+      "bytes": 1690,
+      "sha256": "92611e67518f262801524befa8e1ac6f8bf7de7de9b71398728e96436ef2d65a"
+    },
+    {
+      "name": "20-pnp-calendar.js",
+      "bytes": 16363,
+      "sha256": "3a3980993dc93c84deda90982aaab044e08ec19b9c89f83d4591bb7a93c10a69"
+    },
+    {
+      "name": "21-revision-engine.js",
+      "bytes": 6899,
+      "sha256": "d757f0c6b03ec62b74d61402eb86fe003773ea2faf06d6e62e7ec4ccb376be5b"
+    },
+    {
+      "name": "22-upsc-prompts.js",
+      "bytes": 4917,
+      "sha256": "fae219b4e69d2cf414cd5dc6218694670fc57c39d9c34a4f1cbd102e2239f36a"
+    },
+    {
+      "name": "23-spaced-revision.js",
+      "bytes": 25375,
+      "sha256": "d6a9306ee67328252a1b09001cbe87379dbd7e9285c5b5d815353c20317b1f84"
+    },
+    {
+      "name": "24-master-schedule.js",
+      "bytes": 11981,
+      "sha256": "d0ca5ca6959d8ce64a917eab7367288ee45d94c2665265b43f2d7ca36b647de3"
+    },
+    {
+      "name": "25-execution-dashboard.js",
+      "bytes": 16639,
+      "sha256": "6727d21975b15c64c8f5831c01dff5c5ec3e07b780b90ddd9e4c754483a2b835"
+    },
+    {
+      "name": "26-custom-topics.js",
+      "bytes": 4755,
+      "sha256": "6185e6cc320b5e31b29276bcf5ff32338efd8789bc5dce215187ffd3a043c166"
+    },
+    {
+      "name": "27-daily-planner.js",
+      "bytes": 5779,
+      "sha256": "df2014a9b68510321b3fde3b46b63fee638a64528478293fe82008d50475b9db"
+    },
+    {
+      "name": "28-study-tools.js",
+      "bytes": 10152,
+      "sha256": "42c5553f77d8864b2be336684a4b338821a37c7e9e81a8fe7913bdc1690b2491"
+    },
+    {
+      "name": "29-daily-hours.js",
+      "bytes": 5462,
+      "sha256": "2d818d531d4feea8b363ccd6f988ca71669d16cb9b98f652e38556f17210fe71"
+    },
+    {
+      "name": "30-backlog-tracker.js",
+      "bytes": 5789,
+      "sha256": "27c31ee7e1d9c012551da9408a08cfc55dd97839d6fad454fc6efa725edf3acd"
+    },
+    {
+      "name": "31-workspace-navigation.js",
+      "bytes": 7647,
+      "sha256": "2a2ded48bcbacb693650415adce936fadfd91821b0f2bbdef754317bb7bae513"
+    },
+    {
+      "name": "32-quick-confidence.js",
+      "bytes": 1711,
+      "sha256": "b183ac654c7a6d3ddcf4446f1142b7e9957fc449f060d45b91b58da8ef851e83"
+    },
+    {
+      "name": "33-dashboard-model.js",
+      "bytes": 5148,
+      "sha256": "d88677e4b16bcf1c2bb7a12564bef216cffb312084033bb05e0593e7bb16edfb"
+    },
+    {
+      "name": "34-dashboard-execution.js",
+      "bytes": 14939,
+      "sha256": "273d3513ed3038b7715ebc85378e6ea4c393600ce9d683c30bb90c98a3fd6976"
+    },
+    {
+      "name": "35-preparation-model.js",
+      "bytes": 6697,
+      "sha256": "253e44a19d82f597198536ae9268d94d3a1eb87891e2c49c513ed9d4b8bbe2b6"
+    },
+    {
+      "name": "36-preparation-tools.js",
+      "bytes": 18029,
+      "sha256": "4a2b4af20db073b27c38c3a533374e5b17412b302e86bf076abd804246212504"
+    },
+    {
+      "name": "37-subject-trends.js",
+      "bytes": 2087,
+      "sha256": "0bcfd89ed3a2ab13138af8410b01c9d5c644d45079167c1c710de1d5c268e23b"
+    },
+    {
+      "name": "38-text-quiz-parser.js",
+      "bytes": 3993,
+      "sha256": "5527b70eb852be3a2405335f8395c1357b94c8df09b5b730cd527e8f9e0a1e89"
+    },
+    {
+      "name": "39-text-quiz-ui.js",
+      "bytes": 3862,
+      "sha256": "9b2d79109aefb98915aaecc338bb5e92fcb5f0f3741fd8217e59558cf7752988"
+    },
+    {
+      "name": "40-question-count.js",
+      "bytes": 2469,
+      "sha256": "8942b8f2342dc0e439e8178514fe66109c7c1a4aea65c3c1512ebdc99a10eb65"
+    },
+    {
+      "name": "41-first-question-recovery.js",
+      "bytes": 1058,
+      "sha256": "b8bbe2e14dc6b617e52dad77192b633cd18db7b719d4c46305f8c9c0f116cfa9"
+    }
+  ],
+  "assets": {
+    "mistake-mark.webp": {
+      "bytes": 36382,
+      "sha256": "ac20091f4860d39aa72c0ed5ad9dc1210b9dd873d458c37366e8144628561dc0",
+      "mime": "image/webp"
+    },
+    "newspaper-reader.webp": {
+      "bytes": 91100,
+      "sha256": "4a58d91fe03c93800585630eefb218148b9dfa650e5c2cfd4ef11bb8a057d6bd",
+      "mime": "image/webp"
+    },
+    "footer-detail.webp": {
+      "bytes": 19586,
+      "sha256": "ae65dff3d58b30e341fd018c32fabbd7618f9627444fd9cb0109d0d2c6140e4d",
+      "mime": "image/webp"
+    },
+    "illustrated-students.gif": {
+      "bytes": 932297,
+      "sha256": "eb8a9cd411a129c514ada2937af91a259ca7b5beb8221361874a9d888b292a30",
+      "mime": "image/gif"
+    },
+    "students-left.webp": {
+      "bytes": 20004,
+      "sha256": "e55689b26f2e2193dc343b89e1d1ddb3028447fb50391d9aa8a7fd5bad317654",
+      "mime": "image/webp"
+    },
+    "students-right.webp": {
+      "bytes": 21878,
+      "sha256": "d008bd6e50826e845471fdd5dcb626297d80c884ec22b830973a38f51e583886",
+      "mime": "image/webp"
+    }
+  },
+  "build": "52.0-scanned-pdf-review"
+}

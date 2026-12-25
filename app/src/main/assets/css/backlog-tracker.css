@@ -1,0 +1,15 @@
+#backlogTracker{max-width:1100px;margin:auto;color:var(--ink)}
+.bl-head,.bl-launch,.bl-actions,.bl-filters{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.bl-head h2{font:700 clamp(30px,4vw,44px) Georgia,serif;margin:5px 0}
+.bl-kicker{font-size:11px;letter-spacing:.12em;font-weight:750;color:var(--accent);text-transform:uppercase}
+.bl-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.bl-stats>div,.bl-row,.bl-launch{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px}
+.bl-stats strong,.bl-launch small{display:block}
+.bl-stats strong{font:700 28px Georgia,serif}
+.bl-filters label{flex:1;min-width:130px}
+.bl-row{margin:12px 0}
+.bl-row h3{font:700 21px Georgia,serif;margin:8px 0}
+.bl-actions{justify-content:flex-start}
+.bl-launch{margin:12px 0}
+#backlog-dialog{background:var(--card);color:var(--ink);border:1px solid var(--border);border-radius:16px;padding:22px;width:min(94vw,480px)}
+#backlog-dialog::backdrop{background:#17192388}

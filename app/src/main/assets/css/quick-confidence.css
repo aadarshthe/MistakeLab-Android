@@ -1,0 +1,15 @@
+.ml46-confidence{
+ min-width:0;margin:16px 0 12px;padding:12px;border:1px solid var(--border);
+ border-radius:12px;background:var(--card);color:var(--ink);
+}
+.ml46-confidence legend{font:650 14px system-ui,sans-serif;padding:0 5px}
+.ml46-options{display:flex;flex-wrap:wrap;gap:7px}
+.ml46-options button{
+ display:inline-flex;align-items:center;gap:6px;padding:8px 11px;min-height:38px;
+ border:1px solid var(--border);border-radius:9px;background:var(--control);color:var(--ink);
+ font:600 13px/1.3 system-ui,sans-serif;
+}
+.ml46-options button[aria-pressed=true]{border-color:var(--accent);background:var(--soft);color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.ml46-options button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ml46-options kbd{font:500 11px/1 system-ui,sans-serif;opacity:.75}
+@media(max-width:600px){.ml46-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.ml46-options button{justify-content:center;padding:9px 4px}.ml46-options kbd{display:none}}

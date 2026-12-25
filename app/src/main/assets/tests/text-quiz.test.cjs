@@ -1,0 +1,16 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),c=vm.createContext({console});
+const parser=fs.readFileSync(path.join(root,'js/13-pdf-extraction-parsers.js'),'utf8').split('\n').filter(x=>/^function (uClean|uHeads|uOptions|uQuestions|uSolutions)\(/.test(x)).join('\n');
+vm.runInContext(parser,c);vm.runInContext(fs.readFileSync(path.join(root,'js/38-text-quiz-parser.js'),'utf8')+';this.T=TextQuiz50',c);
+const T=c.T,q='1. Which is correct?\n(a) One\n(b) Two\n(c) Three\n(d) Four\n2. Choose a value\nA. Red\nB. Blue\nC. Green\nD. Gold';
+let r=T.parse(q,'1. B\n2. D','','Polity');
+assert.equal(r.count,2);assert.equal(r.questionCount,2);assert.equal(r.answerCount,2);assert.equal(r.qs[0].key,1);assert.equal(r.qs[1].key,3);assert.equal(r.qs[0].subject,'Polity');
+r=T.parse('Q1. Test?\n(a) A\n(b) B\n(c) C\n(d) D\nAnswer: (c)\nExplanation: because', '', '', '');
+assert.equal(r.qs[0].key,2);assert.equal(r.count,1);
+r=T.parse(q,'1. B\n1. C\n2. D','','');assert.equal(r.qs[0].key,-1);assert.equal(r.conflicts[0],1);
+r=T.parse(q,'1. B','','');assert.equal(r.qs[1].key,-1);
+r=T.parse('1. First?\n(a) A\n(b) B\n(c) C\n(d) D\n3. Third?\n(a) A\n(b) B\n(c) C\n(d) D','1. A\n3. B','','');assert.equal(r.count,3);assert.equal(r.qs[1].text,'');
+assert.throws(()=>T.parse('hello','','',''),/No questions/);
+assert.throws(()=>T.parse(q,'',301,''),/between 1 and 300/);
+const manual=T.answerMap('1. D\n2. B\n2. C\n3. A');assert.equal(manual.out.get(1).key,3);assert.equal(manual.conflicts.has(2),true);assert.equal(manual.out.get(3).key,0);
+console.log('PASS pasted combined/separate formats, answers, conflicts, missing questions and validation');

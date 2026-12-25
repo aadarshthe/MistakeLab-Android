@@ -1,0 +1,28 @@
+#dailyPlanner{max-width:1150px;margin:auto;color:var(--ink)}
+.dp-heading,.dp-panel-head,.dp-overview,.dp-row,.dp-actions,.dp-launch{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.dp-heading{margin:14px 0 22px}
+.dp-kicker{font-size:11px;letter-spacing:.13em;font-weight:750;color:var(--accent);text-transform:uppercase}
+#dailyPlanner h2,#dailyPlanner h3,.dp-launch h3{font-family:Georgia,serif;letter-spacing:-.035em;color:var(--ink)}
+#dailyPlanner h2{font-size:clamp(32px,4vw,46px);margin:5px 0}
+#dailyPlanner h3,.dp-launch h3{font-size:26px;margin:5px 0}
+#dailyPlanner p,#dailyPlanner small,.dp-launch small{color:var(--muted)}
+.dp-overview,.dp-panel,.dp-stats>div,.dp-tabs button{background:var(--card);border:1px solid var(--border);border-radius:17px;padding:20px}
+.dp-overview>div{flex:1}
+.dp-overview strong,.dp-stats strong{display:block;font-size:25px;margin-top:7px}
+.dp-overview>b{font:700 30px Georgia,serif;color:var(--accent)}
+.dp-progress{height:8px;background:var(--control);border-radius:8px;margin-top:12px;overflow:hidden}
+.dp-progress i{display:block;height:100%;background:#44936d}
+.dp-stats,.dp-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
+.dp-stats small,.dp-tabs span{color:var(--muted)}
+#dailyPlanner .dp-tabs button{text-align:left;color:var(--ink);padding:16px}
+#dailyPlanner .dp-tabs button[aria-pressed=true]{background:var(--soft);border-color:var(--accent)}
+.dp-tabs strong,.dp-tabs span{display:block}
+.dp-tabs strong{font-size:17px}
+.dp-panel{margin:16px 0}
+.dp-row{padding:17px 0;border-top:1px solid var(--border)}
+.dp-row h4{font:700 19px Georgia,serif;margin:6px 0;overflow-wrap:anywhere}
+.dp-row>div:first-child{flex:1 1 250px;min-width:0}
+.dp-status{border-radius:20px;padding:5px 10px;background:var(--control);font-size:12px;font-weight:700}
+.dp-status.done{background:#c6e9d1;color:#17472a}
+.dp-status.late{background:#ffe3a0;color:#624000}
+@media(max-width:600px){.dp-stats,.dp-tabs{gap:5px}.dp-stats>div,.dp-tabs button{padding:10px!important}.dp-tabs strong{font-size:13px}.dp-stats strong{font-size:19px}.dp-panel,.dp-overview{padding:14px}}

@@ -1,0 +1,10 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),c=vm.createContext({console});
+const src=fs.readFileSync(path.join(root,'js/13-pdf-extraction-parsers.js'),'utf8').split('\n').filter(x=>/^function (uClean|uHeads|uOptions|uQuestions|uSolutions)\(/.test(x)).join('\n');
+vm.runInContext(src,c);vm.runInContext(fs.readFileSync(path.join(root,'js/41-first-question-recovery.js'),'utf8'),c);
+const cover='DO NOT OPEN THIS TEST BOOKLET UNTIL YOU ARE TOLD TO DO SO';
+c.paper=`${cover}\n1. IMMEDIATELY CHECK THE BOOKLET.\n2. Other instruction.\n${cover}\n1. Consider these provisions and select the correct inference from the following details.\n1. Citizenship\n2. Elections\n3. Fundamental rights\n(a) One\n(b) Two\n(c) Three\n(d) Four\n2. Another question?\n(a) A\n(b) B\n(c) C\n(d) D`;
+const r=vm.runInContext('uQuestions(paper,2)',c);
+assert.equal(r.size,2);assert.match(r.get(1).text,/Consider these provisions/);assert.equal(r.get(1).opts[3],'Four');assert.equal(r.get(2).opts[0],'A');
+c.oneNotice=c.paper.replace(cover,'cover');assert.equal(vm.runInContext('uQuestions(oneNotice,2).has(1)',c),false);
+console.log('PASS first question recovery with numbered statements and repeated cover notice');

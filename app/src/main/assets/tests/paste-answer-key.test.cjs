@@ -1,0 +1,13 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),c=vm.createContext({console});
+const lines=fs.readFileSync(path.join(root,'js/13-pdf-extraction-parsers.js'),'utf8').split('\n').filter(x=>/^function (uClean|uHeads|uOptions|uQuestions|uSolutions)\(/.test(x)).join('\n');
+vm.runInContext(lines,c);vm.runInContext(fs.readFileSync(path.join(root,'js/38-text-quiz-parser.js'),'utf8'),c);
+const preview=fs.readFileSync(path.join(root,'js/15-large-test-workflow.js'),'utf8');
+const start=preview.indexOf("$('v52-key-apply').onclick=()=>{"),end=preview.indexOf('function approveAll()',start);
+assert.ok(start>=0&&end>start);
+vm.runInContext(`const nodes={'v52-key-text':{value:'1. D\\n2. B\\n2. C\\n3. A'},'v52-key-status':{textContent:''},'v52-key-apply':{}};function $(s){return nodes[s]}const total=3,draft={qs:[{key:-1},{key:0},{key:-1}]},verified=new Set([0,1,2]);let draws=0;function draw(){draws++}`,c);
+vm.runInContext(preview.slice(start,end),c);vm.runInContext("nodes['v52-key-apply'].onclick()",c);
+assert.equal(vm.runInContext('draft.qs[0].key',c),3);assert.equal(vm.runInContext('draft.qs[1].key',c),-1);
+assert.equal(vm.runInContext('draft.qs[2].key',c),0);assert.equal(vm.runInContext('verified.size',c),0);
+assert.match(vm.runInContext("nodes['v52-key-status'].textContent",c),/Conflicting entries skipped: 2/);
+console.log('PASS pasted key application resets verification and clears conflicting answers');

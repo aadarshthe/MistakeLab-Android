@@ -1,0 +1,19 @@
+#preparationTools{max-width:1280px;margin:auto}
+.p48-head{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.p48-kicker{color:var(--accent);font:700 11px/1.5 system-ui,sans-serif;letter-spacing:.1em}
+.p48-card{border:1px solid var(--border);border-radius:17px;background:var(--card);color:var(--ink);padding:22px;margin:16px 0}
+.p48-launch{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.p48-launch small,.p48-row small{display:block;color:var(--muted);margin-top:5px}
+.p48-card p,#p48-dialog p{color:var(--muted)}
+.p48-tabs,.p48-actions{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}
+.p48-tabs button{background:var(--control);color:var(--ink);border:1px solid var(--border)}
+.p48-tabs button[aria-pressed=true]{background:var(--soft);color:var(--accent);border-color:var(--accent)}
+.p48-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:9px;margin:18px 0}
+.p48-grid>div{background:var(--control);padding:13px;border-radius:10px}.p48-grid b,.p48-grid small,.p48-grid span{display:block}.p48-grid b{font-size:22px;margin:4px 0}.p48-grid small,.p48-grid span{color:var(--muted)}
+.p48-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px solid var(--border)}
+.p48-scroll{overflow:auto}.p48-card table{width:100%;border-collapse:collapse}.p48-card td,.p48-card th{text-align:left;padding:10px;border-bottom:1px solid var(--border)}
+.p48-card details{margin:13px 0}.p48-card summary{cursor:pointer;font-weight:700}
+#p48-dialog{width:min(640px,calc(100% - 24px));max-height:90vh;overflow:auto;border:1px solid var(--border);border-radius:18px;background:var(--card);color:var(--ink);padding:24px}
+#p48-dialog::backdrop{background:#0009}#p48-dialog label{display:block;margin:12px 0}#p48-dialog input[type=checkbox]{width:auto}#p48-dialog textarea{width:100%}
+#p48-dialog li{margin:8px 0}
+@media(max-width:650px){.p48-head,.p48-row,.p48-launch{align-items:flex-start;flex-direction:column}.p48-card{padding:16px}}

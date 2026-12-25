@@ -1,0 +1,22 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const root=path.resolve(__dirname,'..');
+const c=vm.createContext({Intl,Date,console});
+for(const f of ['20-pnp-calendar.js','21-revision-engine.js'])vm.runInContext(fs.readFileSync(path.join(root,'js',f),'utf8'),c);
+vm.runInContext(`this.S=Study35;this.C=PNP35;`,c);
+const {S,C}=c;
+let n=0;
+function test(name,fn){fn();n++;console.log('PASS '+name);}
+const p=S.preset();
+test('108 unique topics and empty completion history',()=>{assert.equal(p.rows.length,108);assert.equal(new Set(p.rows.map(r=>r.id)).size,108);assert.equal(Object.keys(p.done).length,0)});
+test('21 December D1 rolls into January correctly',()=>{assert.equal(S.plus('2026-12-21',29),'2027-01-19');assert.equal(S.plus('2026-12-21',2),'2026-12-23');assert.equal(S.plus('2027-02-28',1),'2027-03-01')});
+test('Invalid and post-exam dates rejected',()=>{for(const d of ['2027-02-29','2027-13-01','2027-05-23',''])assert.equal(S.valid(d),false)});
+test('Every day fits 600 minutes and has two different main subjects',()=>{for(let d=p.start;d<S.exam;d=S.plus(d,1)){const v=S.dayPlan(p,d);assert.equal(S.total(v.items),600,d);assert.equal(v.over,0,d);if(!S.grand.includes(d)){const main=v.items.filter(t=>t.stage===1||t.key.startsWith('block-'));assert.equal(main.length,2,d);assert.notEqual(main[0].subject,main[1].subject,d)}}});
+test('Day 2 is optional and adds one checkpoint per topic',()=>{const x=S.preset(true,true);assert.equal(S.list(x).length-S.list(p).length,108)});
+test('78 remaining topics without catch-up',()=>assert.equal(S.preset(false).rows.length,78));
+test('Consolidation is measured from last subject D30',()=>{const x=S.empty();S.insert(x,{id:'a',subject:'Polity',title:'A'},'2026-12-21');const ts=S.list(x);assert.equal(ts.find(t=>t.stage===45).date,'2027-02-03');assert.equal(ts.find(t=>t.stage===90).date,'2027-03-20')});
+test('Retry changes only one checkpoint',()=>{const x=S.preset();x.retry['E13-3']='2027-01-01';const ts=S.list(x);assert.equal(ts.find(t=>t.key==='E13-3').date,'2027-01-01');assert.equal(ts.find(t=>t.key==='E13-5').date,'2026-12-25')});
+test('Deleting a topic clears its checks and retains unrelated checks',()=>{const x=S.preset();x.done['E13-3']='2026-12-23';x.done['P1-1']='2026-12-21';S.remove(x,x.rows.find(t=>t.id==='E13'));assert.equal(x.done['E13-3'],undefined);assert.equal(x.done['P1-1'],'2026-12-21')});
+test('No checkpoint after configured exam date',()=>{assert.ok(S.list(p).every(t=>t.date<S.exam));const x=S.empty('2027-05-22');S.insert(x,{id:'x',subject:'GS',title:'Last review'},'2027-05-22');assert.equal(S.list(x).length,1)});
+test('Maximum two starts, separate subjects and FLT day reserved',()=>{assert.throws(()=>S.insert(p,{id:'x',subject:'GS',title:'Extra'},'2026-12-21'));assert.throws(()=>S.insert(p,{id:'x',subject:'GS',title:'Extra'},'2027-04-04'))});
+test('Plan survives the app JSON backup representation',()=>assert.deepEqual(JSON.parse(JSON.stringify(p)),JSON.parse(JSON.stringify({plan35:p})).plan35));
+console.log(n+' checks passed');

@@ -1,0 +1,6 @@
+.text-quiz-import{border:1px solid var(--border);border-radius:16px}
+.text-quiz-kicker{font-size:11px;font-weight:750;letter-spacing:.12em;color:var(--accent)}
+.text-quiz-import h2{margin:6px 0}
+.text-quiz-import textarea{width:100%;resize:vertical;min-height:110px}
+.text-quiz-import form>label{display:block;margin:14px 0}
+#text-quiz-status{display:inline-block;margin:8px;color:var(--ink)}

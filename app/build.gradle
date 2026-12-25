@@ -7,8 +7,8 @@ android {
         applicationId 'com.mistakelab.upsc'
         minSdk 24
         targetSdk 35
-        versionCode 1
-        versionName '52.0-android.1'
+        versionCode 3
+        versionName '52.0-android.3'
     }
 }
 

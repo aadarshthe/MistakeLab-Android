@@ -1,12 +1,17 @@
 {
   "source": "/mnt/data/upsc_mistake_lab_v34_1_refresh_fixed.html",
   "source_size": 2416312,
-  "index_size": 13985,
+  "index_size": 14094,
   "styles": [
     {
       "name": "analytics.css",
       "bytes": 7790,
       "sha256": "891b1c724b8030981c39dc3b1a7419e672074fc92d378730563134c33cdd9c01"
+    },
+    {
+      "name": "android-mobile.css",
+      "bytes": 4891,
+      "sha256": "3c1af384e6c4ead0a7dcdcd6d5adeefb7d6c39e60b3ce0e330ae0ef9d2a24655"
     },
     {
       "name": "backlog-tracker.css",
@@ -142,8 +147,8 @@
     },
     {
       "name": "11-supabase-data-sync.js",
-      "bytes": 15547,
-      "sha256": "c709d7233f5fc513946c1aa3bc5a4f1bb200970d4ced779d1c52961cce15d72c"
+      "bytes": 15575,
+      "sha256": "c46032eb6fc513060e008bf05275621fd306b87f395fd8089dce3634e765099a"
     },
     {
       "name": "12-scanned-pdf-support.js",
@@ -294,12 +299,17 @@
       "name": "41-first-question-recovery.js",
       "bytes": 1058,
       "sha256": "b8bbe2e14dc6b617e52dad77192b633cd18db7b719d4c46305f8c9c0f116cfa9"
+    },
+    {
+      "name": "android-downloads.js",
+      "bytes": 1272,
+      "sha256": "a371e6b0f9150fa3f3e122d034b23a30f1b4738999895d56e541bd758cd932c1"
     }
   ],
   "assets": {
     "mistake-mark.webp": {
-      "bytes": 36382,
-      "sha256": "ac20091f4860d39aa72c0ed5ad9dc1210b9dd873d458c37366e8144628561dc0",
+      "bytes": 17506,
+      "sha256": "cdb44c4a8efafd75455ed5013b6a4918e2adf804479acf13514b75f23c7f665f",
       "mime": "image/webp"
     },
     "newspaper-reader.webp": {

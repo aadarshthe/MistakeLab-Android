@@ -1,15 +1,39 @@
-plugins { id 'com.android.application' }
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.kotlin.compose)
+}
 
 android {
     namespace 'com.mistakelab.upsc'
     compileSdk 35
     defaultConfig {
-        applicationId 'com.mistakelab.upsc'
+        applicationId 'com.mistakelab.upsc.mobile'
         minSdk 24
         targetSdk 35
-        versionCode 3
-        versionName '52.0-android.3'
+        versionCode 57
+        versionName '57.0-native-foundation'
     }
+    buildTypes {
+        debug { applicationIdSuffix '.dev' }
+        release { minifyEnabled false }
+    }
+    buildFeatures { compose true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = '17' }
 }
 
-dependencies { implementation 'androidx.webkit:webkit:1.12.1' }
+dependencies {
+    implementation(platform(libs.compose.bom))
+    implementation(libs.activity.compose)
+    implementation(libs.lifecycle.runtime.ktx)
+    implementation(libs.lifecycle.viewmodel.ktx)
+    implementation(libs.compose.ui)
+    implementation(libs.compose.foundation)
+    implementation(libs.compose.material3)
+    implementation(libs.compose.icons)
+    testImplementation(libs.junit)
+}
